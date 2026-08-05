@@ -88,3 +88,6 @@ pyvault/
 ## 📄 License
 
 MIT
+
+## Status
+![GitHub stars](https://img.shields.io/github/stars/abirkhan3323-source/pyvault?style=social)
